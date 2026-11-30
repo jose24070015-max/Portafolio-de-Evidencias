@@ -610,7 +610,7 @@ El objetivo de este portafolio de evidencias es recopilar, organizar y analizar 
 
 1. [Rúbrica del Portafolio de la Unidad 3 ](#1-Rúbrica-del-Portafolio-de-la-Unidad-3)
 2. [Reflexión General de la Unidad 3 ](#2-Reflexión-General-de-la-Unidad-3)
-3. [ADA 1. Ley de Amdahl y procesamiento paralelo.](#3-Ley-de-Amdahl-y-procesamiento-paralelo.)
+3. [ADA 1. Ley de Amdahl y procesamiento paralelo.](#3-Ley-de-Amdahl-y-procesamiento-paralelo)
 4. [ADA 2. Mapa conceptual de Procesamiento Paralelo y Supercómputo](#4-Mapa-conceptual-de-Procesamiento-Paralelo-y-Supercómputo)
 5. [Reflexión General de la Unidad 4](#5-Reflexión-General-de-la-Unidad-4)
 6. [Conclusión la Unidad 4](#6-Conclusión-de-la-Unidad-4)
@@ -636,7 +636,7 @@ Rúbrica
 
 ---
 
-# 3. Ley de Amdahl y procesamiento paralelo.
+# 3. Ley de Amdahl y procesamiento paralelo
 
 ## Descripción de la actividad
 En esta actividad se resolvieron ejercicios prácticos aplicados al procesamiento paralelo utilizando la Ley de Amdahl. A partir de datos específicos sobre la fracción paralelizable de una tarea y el número de procesadores disponibles, se aplicó la fórmula matemática correspondiente para determinar de forma exacta cuántas veces se acelera el rendimiento de un sistema computacional.
