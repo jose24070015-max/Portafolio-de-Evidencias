@@ -536,12 +536,12 @@ Durante la práctica pudimos haber limpiado los contactos de los componentes con
 
 ---
 
-## Reflexión General de la Unidad 3
+# 7. Reflexión General de la Unidad 3
 
 A lo largo de la Unidad 3 logré integrar la teoría con la práctica al comprender cómo funciona internamente la arquitectura de una computadora y cómo aplicar ese conocimiento en su cuidado físico. Por un lado, estudiar la evolución y el papel del chipset me permitió entender de qué manera se comunican el procesador, la memoria y los distintos periféricos para garantizar un rendimiento fluido. Por otro lado, la práctica de laboratorio reforzó este aprendizaje al llevarme a manipular directamente los componentes internos de un equipo portátil para realizar su mantenimiento preventivo bajo medidas de seguridad adecuadas.
 
 ---
 
-## Conclusión de la Unidad 3
+# 8. Conclusión de la Unidad 3
 
 Los conocimientos adquiridos en esta unidad son fundamentales para mi formación profesional, ya que permiten diagnosticar, mantener y optimizar equipos de cómputo con criterio técnico y seguridad. Comprender tanto la comunicación interna de los componentes como su correcto mantenimiento físico sienta bases sólidas para resolver fallas reales de hardware y prolongar la vida útil de cualquier sistema.
