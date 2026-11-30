@@ -659,7 +659,7 @@ En esta actividad se elaboró de forma manual un mapa conceptual sobre el proces
 
 ## Evidencia 
 ![Image](rubrimapa.jpg)
-![Image](rubrimapa.jpg)
+![Image](rubrimapa2.jpg)
 
 Mapa Conceptual
 
