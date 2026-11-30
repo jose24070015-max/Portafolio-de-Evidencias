@@ -607,35 +607,13 @@ El objetivo de este portafolio de evidencias es recopilar, organizar y analizar 
 
 # Índice
 
-1. [Rúbrica del Portafolio de la Unidad 3 ](#1-Rúbrica-del-Portafolio-de-la-Unidad-3)
-2. [Reflexión General de la Unidad 3 ](#2-Reflexión-General-de-la-Unidad-3)
-3. [ADA 1. Ley de Amdahl y procesamiento paralelo.](#3-Ley-de-Amdahl-y-procesamiento-paralelo)
-4. [ADA 2. Mapa conceptual de Procesamiento Paralelo y Supercómputo](#4-Mapa-conceptual-de-Procesamiento-Paralelo-y-Supercómputo)
-5. [Reflexión General de la Unidad 4](#5-Reflexión-General-de-la-Unidad-4)
-6. [Conclusión la Unidad 4](#6-Conclusión-de-la-Unidad-4)
-
-# 1. Rúbrica del Portafolio de la Unidad 3 
-
-## Descripción de la actividad
+1. [ADA 1. Ley de Amdahl y procesamiento paralelo.](#1-Ley-de-Amdahl-y-procesamiento-paralelo)
+2. [ADA 2. Mapa conceptual de Procesamiento Paralelo y Supercómputo](#2-Mapa-conceptual-de-Procesamiento-Paralelo-y-Supercómputo)
+3. [Reflexión General de la Unidad 4](#3-Reflexión-General-de-la-Unidad-4)
+4. [Conclusión la Unidad 4](#4-Conclusión-de-la-Unidad-4)
 
 
-## Evidencia 
-Rúbrica 
-![Image](rubri.pdf)
-
-## ¿Qué aprendí?
-
-
-## Errores y aspectos por mejorar
-
----
-
-# 2. Reflexión General de la Unidad 3 
-
-
----
-
-# 3. Ley de Amdahl y procesamiento paralelo
+# 1. Ley de Amdahl y procesamiento paralelo
 
 ## Descripción de la actividad
 En esta actividad se resolvieron ejercicios prácticos aplicados al procesamiento paralelo utilizando la Ley de Amdahl. A partir de datos específicos sobre la fracción paralelizable de una tarea y el número de procesadores disponibles, se aplicó la fórmula matemática correspondiente para determinar de forma exacta cuántas veces se acelera el rendimiento de un sistema computacional.
@@ -650,7 +628,7 @@ Aprendí a calcular y predecir el límite teórico de mejora en la velocidad de 
 Se puede mejorar la presentación y legibilidad cuidando el espacio entre los encabezados de los datos del alumno y el título de la actividad para evitar que el texto se vea amontonado.
 
 ---
-# 4. Mapa conceptual de Procesamiento Paralelo y Supercómputo.
+# 2. Mapa conceptual de Procesamiento Paralelo y Supercómputo.
 
 ## Descripción de la actividad
 
@@ -673,11 +651,11 @@ Aprendí a clasificar las distintas arquitecturas de cómputo según la forma en
 Faltó profundizar un poco más en el desarrollo de cada tema incluido, explicando con mayor detalle cómo funcionan las arquitecturas de la Taxonomía de Flynn o los ejemplos de aplicaciones reales de las supercomputadoras Miztli y LANCAD en lugar de limitarse a definiciones breves.
 
 ---
-# 5. Reflexión General de la Unidad 4
+# 3. Reflexión General de la Unidad 4
 
 Logré comprender cómo el procesamiento paralelo permite resolver problemas computacionales complejos dividiendo las tareas entre múltiples núcleos o procesadores, cmbinar la organización conceptual de las arquitecturas y supercomputadoras mediante el mapa con los cálculos prácticos de la Ley de Amdahl me permitió entender que aumentar la potencia de un sistema no solo depende de sumar hardware, sino de qué tanto puede paralelizarse.
 
 ---
-# 6. Conclusión de la Unidad 4 
+# 4. Conclusión de la Unidad 4 
 
 Los conocimientos adquiridos en esta unidad son esenciales para entender cómo operan los sistemas de alto rendimiento actuales y cómo evaluar sus límites reales de velocidad. Dominar tanto la clasificación de las arquitecturas paralelas como el cálculo de su aceleración brinda herramientas sólidas para optimizar procesos y aprovechar mejor los recursos.
