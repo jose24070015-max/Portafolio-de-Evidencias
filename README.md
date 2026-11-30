@@ -203,15 +203,15 @@ El presente portafolio de evidencias tiene como objetivo demostrar de manera org
 
 # Índice
 
-1. [Rúbrica del Portafolio de la Unidad 1 ](#1-portafolio-de-evidencias-unidad1)
-2. [Reflexión General de la Unidad 1 ](#2-reflexión-general-de-la-unidad1)
-3. [Rúbrica Plenaria](#3-plenary-mode3-direct-addressing)
-4. [Ejercicios de Clase Microproccessor](#4-ejercicios-realizados-en-clase)
-5. [Questions and Problems Chapter 2](#5-actividad)
-6. [Ejercicios del Modo de Direccionamiento.](#6-ejercicios--realizados-en-clase)
-7. [Questions and Problems Chapter 3](#7-actividad)
-8. [Reflexión General de la Unidad 2](#8-reflexión-general-de-la-unidad2)
-9. [Conclusión](#9-conclusión) 
+1. [Rúbrica del Portafolio de la Unidad 1 ](#1-Rúbrica-del-Portafolio-de-la-Unidad-1)
+2. [Reflexión General de la Unidad 1 ](#2-Reflexión-General-de-la-Unidad-1)
+3. [Rúbrica Mode 3 Direct Addressing](#3-Rúbrica-de-Exposición-Mode-3-Direct-Addressing)
+4. [Ejercicios de Clase Microproccessor](#4-Ejercicios-de-Clase-Microproccesor)
+5. [Questions and Problems Chapter 2](#5-Questions-and-Problems-Chapter-2)
+6. [Ejercicios del Modo de Direccionamiento.](#6-Ejercicios-de-Modo-de-Direccionamiento)
+7. [Questions and Problems Chapter 3](#7-Questions-and-Problems-Chapter-3)
+8. [Reflexión General de la Unidad 2](#8-Reflexión-General-de-la-Unidad-2)
+9. [Conclusión de la Unidad 2](#9-Conclusión-de-la-Unidad-2) 
 
 ---
 
@@ -378,13 +378,13 @@ Para mejorar, necesito practicar más con ejemplos de instrucciones incorrectas 
 
 ---
 
-# Reflexión General de la Unidad 2
+# 8. Reflexión General de la Unidad 2
 
 Esta unidad representó un paso clave para entender cómo opera realmente el microprocesador por dentro. Trabajar con el cálculo de direcciones de memoria en hexadecimal, los registros de segmento y las operaciones con la instrucción MOV me exigió mucha más precisión y atención al detalle. Asimismo, preparar la exposición sobre direccionamiento directo y resolver los ejercicios teóricas me ayudó a comprender las reglas estrictas del lenguaje ensamblador, la compatibilidad de tamaños de datos y la importancia de estructurar correctamente las ideas antes de programar o explicar un tema técnico.
 
 ---
 
-# Conclusión
+# 9. Conclusión de la Unidad 2 
 El desarrollo de este portafolio de evidencias de la Unidad 2 permitió evaluar de forma integral el aprendizaje adquirido sobre la arquitectura de microprocesadores, la gestión de memoria y los modos de direccionamiento, a través de las diferentes actividades desde exposiciones plenarias hasta la resolución de ejercicios prácticos.
 
 Como resultado de este proceso, no solo se fortaleció la capacidad técnica para analizar instrucciones y calcular direcciones de memoria, sino que también se puede reconocer las dificultades iniciales con el cálculo hexadecimal y la identificación de operandos inválidos permitió establecer estrategias de mejora. 
