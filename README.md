@@ -294,6 +294,7 @@ Debo mejorar la precisión al realizar las multiplicaciones y sumas en hexadecim
 Resolución de ejercicios prácticos sobre la arquitectura de microprocesadores, cálculo de direcciones de memoria en modo real y el uso de registros.
 
 ## Evidencia
+
 ![Imagen](Actividad.jpeg)
 ![Imagen](Actividad1.jpeg)
 ![Imagen](Actividad2.jpeg)
