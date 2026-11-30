@@ -432,15 +432,29 @@ Identificar y conocer los diferentes componentes que conforman un equipo de cóm
 
 ## Descripción de la actividad
 
+Elaboré el Portafolio de Evidencias correspondiente a la Unidad 2 con el propósito de recopilar y organizar los trabajos realizados durante el segundo parcial. 
+
+A través de este documento estructuré las evidencias seleccionadas e integré reflexiones personales sobre los aprendizajes obtenidos, un análisis autocrítico de los errores cometidos con sus respectivas propuestas de mejora, y una vinculación entre los fundamentos teóricos y prácticos vistos en clase, siguiendo el formato establecido para demostrar el dominio de los temas de la unidad.
+
 ## Evidencia 
+Rúbrica de la Unidad 2 
+
+![Imagen](rubricaU2.jpg)
 
 ## ¿Qué aprendí?
 
+Aprendí a organizar y documentar de manera estructurada mi propio proceso de aprendizaje, seleccionando los trabajos más representativos de la unidad para demostrar el dominio de los temas.
+
 ## Errores y aspectos por mejorar
+
+Es necesario profundizar más en las reflexiones sobre los aprendizajes obtenidos para evitar descripciones superficiales y lograr un análisis más detallado de cada actividad. 
+
+Asimismo, debo fortalecer la autocrítica señalando errores específicos con estrategias concretas de solución, cuidar que la redacción sea totalmente auténtica y personal evitando frases genéricas, e integrar de manera más sólida la teoría con la práctica.
 
 ---
 # 2. Reflexión General de la Unidad 2
 
+La elaboración del portafolio me permitió conectar la teoría con la práctica mediante evidencias concretas, además de hacerme consciente de la importancia de cuidar la profundidad en mis análisis y la autenticidad en mi redacción para seguir mejorando continuamente.
 
 ---
 # 3. Práctica de Laboratorio 1. Documento de cotización para ensamble de equipos de cómputo.
@@ -451,7 +465,7 @@ En esta actividad se realizaron dos cotizaciones para el ensamble de equipos de 
 ## Evidencia 
 Documento de cotización para el ensamble de una pc para los siguientes casos de estudio por equipos
 
-![Documento](prácticadelaboratorio1cotización.pdf)
+![Documento de la Práctica 1](prácticadelaboratorio1cotización.pdf)
 
 Evidencias del documento sellado en clase por el docente. 
 
@@ -485,7 +499,7 @@ En esta actividad se elaboró una guía de mantenimiento para una laptop HP, en 
 ## Evidencia 
 Documento de la guía de mantenimiento
 
-![Imagen](guíademantenimiento.pdf)
+![Guía de Mantenimiento](guíademantenimiento.pdf)
 
 Sello del documento de la guía.
 
@@ -561,3 +575,110 @@ A lo largo de la Unidad 3 logré integrar la teoría con la práctica al compren
 # 8. Conclusión de la Unidad 3
 
 Los conocimientos adquiridos en esta unidad son fundamentales para mi formación profesional, ya que permiten diagnosticar, mantener y optimizar equipos de cómputo con criterio técnico y seguridad. Comprender tanto la comunicación interna de los componentes como su correcto mantenimiento físico sienta bases sólidas para resolver fallas reales de hardware y prolongar la vida útil de cualquier sistema.
+
+---
+
+# Portafolio de Evidencias - Unidad 4
+
+## Arquitectura de Computadoras
+**Alumno:** Jose Israel Canche Tamayo 
+
+**Semestre y grupo:** 5B  
+**Materia:** Arquitectura de Computadoras  
+**Docente:** Gabriel Ubaldo González Cauich  
+**Unidad:** 4
+**Actividad:** Portafolio de Evidencias  
+**Período:** 2026-B 
+
+**Motul, Yucatán, México; 30 de Noviembre de 2026**
+
+---
+
+# Introducción
+
+En esta Unidad 4 se estudiaron los fundamentos y aplicaciones del procesamiento paralelo a través de dos actividades principales. Por un lado, se elaboró un mapa conceptual que sintetiza la clasificación de las arquitecturas computacionales mediante la Taxonomía de Flynn, el ranking mundial de supercomputadoras TOP500 y ejemplos de infraestructura de alto rendimiento en México como Miztli y LANCAD. Por otro lado, se resolvieron ejercicios prácticos aplicando la Ley de Amdahl para calcular el nivel máximo de aceleración que puede alcanzar un sistema al ejecutar tareas de forma simultánea.
+
+---
+
+# Objetivo del Portafolio 
+
+El objetivo de este portafolio de evidencias es recopilar, organizar y analizar los trabajos realizados durante la Unidad 4 para demostrar el dominio de los conceptos sobre procesamiento paralelo, supercómputo y cálculo de aceleración mediante la Ley de Amdahl, fomentando al mismo tiempo la reflexión crítica sobre los aprendizajes obtenidos y las áreas de mejora en mi desempeño académico.
+
+---
+
+# Índice
+
+1. [Rúbrica del Portafolio de la Unidad 3 ](#1-Rúbrica-del-Portafolio-de-la-Unidad-3)
+2. [Reflexión General de la Unidad 3 ](#2-Reflexión-General-de-la-Unidad-3)
+3. [ADA 1. Ley de Amdahl y procesamiento paralelo.](#3-Ley-de-Amdahl-y-procesamiento-paralelo.)
+4. [ADA 2. Mapa conceptual de Procesamiento Paralelo y Supercómputo](#4-Mapa-conceptual-de-Procesamiento-Paralelo-y-Supercómputo)
+5. [Reflexión General de la Unidad 4](#5-Reflexión-General-de-la-Unidad-4)
+6. [Conclusión la Unidad 4](#6-Conclusión-de-la-Unidad-4)
+
+# 1. Rúbrica del Portafolio de la Unidad 3 
+
+## Descripción de la actividad
+
+
+## Evidencia 
+Rúbrica 
+![Documento](laboratoriochipset.pdf)
+
+## ¿Qué aprendí?
+
+
+## Errores y aspectos por mejorar
+
+---
+
+# 2. Reflexión General de la Unidad 3 
+
+
+---
+
+# 3. Ley de Amdahl y procesamiento paralelo.
+
+## Descripción de la actividad
+En esta actividad se resolvieron ejercicios prácticos aplicados al procesamiento paralelo utilizando la Ley de Amdahl. A partir de datos específicos sobre la fracción paralelizable de una tarea y el número de procesadores disponibles, se aplicó la fórmula matemática correspondiente para determinar de forma exacta cuántas veces se acelera el rendimiento de un sistema computacional.
+
+## Evidencia 
+![Image](LeydeAahmdal.jpg)
+
+## ¿Qué aprendí?
+Aprendí a calcular y predecir el límite teórico de mejora en la velocidad de un sistema cuando se agregan más procesadores para trabajar en paralelo. Además, comprendí que la aceleración total de un programa no depende únicamente de la cantidad de núcleos disponibles, sino que está fuertemente restringida por la parte secuencial del código.
+
+## Errores y aspectos por mejorar
+Se puede mejorar la presentación y legibilidad cuidando el espacio entre los encabezados de los datos del alumno y el título de la actividad para evitar que el texto se vea amontonado.
+
+---
+# 4. Mapa conceptual de Procesamiento Paralelo y Supercómputo.
+
+## Descripción de la actividad
+
+En esta actividad se elaboró de forma manual un mapa conceptual sobre el procesamiento paralelo, sintetizando y organizando jerárquicamente sus conceptos principales. En el esquema se abordó la definición general de esta técnica, la clasificación de las arquitecturas computacionales mediante la Taxonomía de Flynn (SISD, SIMD, MISD y MIMD), las características y unidades de medida del ranking mundial TOP500, así como ejemplos de infraestructura de supercómputo de alto rendimiento en México como Miztli y LANCAD.
+
+## Evidencia 
+![Image](rubrimapa.jpg)
+![Image](rubrimapa.jpg)
+
+Mapa Conceptual
+
+![Image](mapa.jpg)
+
+## ¿Qué aprendí?
+
+Aprendí a clasificar las distintas arquitecturas de cómputo según la forma en que procesan instrucciones y datos simultáneamente gracias a la Taxonomía de Flynn, identificando cuáles permiten realmente el paralelismo.
+
+## Errores y aspectos por mejorar
+
+Faltó profundizar un poco más en el desarrollo de cada tema incluido, explicando con mayor detalle cómo funcionan las arquitecturas de la Taxonomía de Flynn o los ejemplos de aplicaciones reales de las supercomputadoras Miztli y LANCAD en lugar de limitarse a definiciones breves.
+
+---
+# 5. Reflexión General de la Unidad 4
+
+Logré comprender cómo el procesamiento paralelo permite resolver problemas computacionales complejos dividiendo las tareas entre múltiples núcleos o procesadores, cmbinar la organización conceptual de las arquitecturas y supercomputadoras mediante el mapa con los cálculos prácticos de la Ley de Amdahl me permitió entender que aumentar la potencia de un sistema no solo depende de sumar hardware, sino de qué tanto puede paralelizarse.
+
+---
+# 6. Conclusión de la Unidad 4 
+
+Los conocimientos adquiridos en esta unidad son esenciales para entender cómo operan los sistemas de alto rendimiento actuales y cómo evaluar sus límites reales de velocidad. Dominar tanto la clasificación de las arquitecturas paralelas como el cálculo de su aceleración brinda herramientas sólidas para optimizar procesos y aprovechar mejor los recursos.
