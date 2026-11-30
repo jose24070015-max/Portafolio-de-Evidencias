@@ -452,13 +452,16 @@ En esta actividad se realizaron dos cotizaciones para el ensamble de equipos de 
 Documento de cotización para el ensamble de una pc para los siguientes casos de estudio por equipos
 
 ![Documento](prácticadelaboratorio1cotización.pdf)
+
 Evidencias del documento sellado en clase por el docente. 
 
 ![Imagen](cotizacionsello.jpg)
 ![Imagen](cotizacionsello2.jpg)
+
 Evidencias de nuestra rúbrica co-evaluada
 
 ![Imagen](rubricaeva.jpg)
+
 Evidencias de la rúbrica que co-evaluamos
 
 ![Imagen](rubricaevar.jpg)
@@ -483,6 +486,7 @@ En esta actividad se elaboró una guía de mantenimiento para una laptop HP, en 
 Documento de la guía de mantenimiento
 
 ![Imagen](guíademantenimiento.pdf)
+
 Sello del documento de la guía.
 
 ![Imagen](selloguia.jpg)
@@ -527,10 +531,12 @@ Rúbrica
 
 ![Imagen](RubricaM.jpg)
 ![Imagen](RubricaM2.jpg)
+
 Evidencias Bitácora
 
 ![Imagen](Bitacora2.jpg)
 ![Imagen](Bitacora.jpg)
+
 Evidencias de la prática
 
 ![Imagen](Evifoto.jpg)
