@@ -450,7 +450,7 @@ En esta actividad se realizaron dos cotizaciones para el ensamble de equipos de 
 
 ## Evidencia 
 Documento de cotización para el ensamble de una pc para los siguientes casos de estudio por equipos
-![Imagen](PrácticadeLaboratorio1_Cotización-para-ensamble-de-equipos-de-cómputo_CruzAyari,CancheIsrael,TamayoMia_5°B.pdf)
+![Documento](prácticadelaboratorio1cotización.pdf)
 Evidencias del documento sellado en clase por el docente. 
 ![Imagen](cotizacionsello.jpg)
 ![Imagen](cotizacionsello2.jpg)
@@ -477,7 +477,7 @@ En esta actividad se elaboró una guía de mantenimiento para una laptop HP, en 
 
 ## Evidencia 
 Documento de la guía de mantenimiento
-![Imagen](GUÍA-DE-MANTENIMIENTO.pdf)
+![Imagen](guíademantenimiento.pdf)
 Sello del documento de la guía.
 ![Imagen](selloguia.jpg)
 
@@ -498,7 +498,7 @@ En esta actividad se investigó qué es el chipset, cómo ha cambiado con el tie
 Presentación de los casos de estudio 
 ->Intel Block Diagram (PCH Architecture)
 ->AMD Chipset Diagrams
-![Imagen](Laboratorio-Chipset.pdf)
+![Documento](laboratoriochipset.pdf)
 
 ## ¿Qué aprendí?
 Aprendí a identificar la función principal del chipset como el encargado de coordinar la comunicación entre el procesador y los demás componentes de la computadora, así como la evolución que ha tenido para hacer que los equipos actuales sean más rápidos al conectar piezas clave como la memoria y los gráficos directamente al procesador. 
