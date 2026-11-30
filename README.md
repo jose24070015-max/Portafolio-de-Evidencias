@@ -424,7 +424,7 @@ Identificar y conocer los diferentes componentes que conforman un equipo de cóm
 5. [Laboratorio Chipset](#5-Laboratorio-Chipset)
 6. [Práctica de laboratorio 2](#6-Práctica-de-laboratorio-2-Mantenimiento-de-equipos-de-cómputo)
 7. [Reflexión General de la Unidad 3](#7-Reflexión-General-de-la-Unidad-3)
-8. [Conclusión](#8-Conclusión) 
+8. [Conclusión](#8-Conclusión-de-la-Unidad-3) 
 
 ---
 
@@ -542,6 +542,6 @@ A lo largo de la Unidad 3 logré integrar la teoría con la práctica al compren
 
 ---
 
-## Conclusión
+## Conclusión de la Unidad 3
 
 Los conocimientos adquiridos en esta unidad son fundamentales para mi formación profesional, ya que permiten diagnosticar, mantener y optimizar equipos de cómputo con criterio técnico y seguridad. Comprender tanto la comunicación interna de los componentes como su correcto mantenimiento físico sienta bases sólidas para resolver fallas reales de hardware y prolongar la vida útil de cualquier sistema.
