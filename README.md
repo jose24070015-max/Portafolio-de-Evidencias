@@ -201,8 +201,8 @@ El presente portafolio de evidencias tiene como objetivo demostrar de manera org
 
 # Índice
 
-1. [Rúbrica del Portafolio](#1-portafolio-de-evidencias-unidad1)
-2. [Reflexión General de la Unidad 1](#2-reflexión-general-de-la-unidad1)
+1. [Rúbrica del Portafolio de la Unidad 1 ](#1-portafolio-de-evidencias-unidad1)
+2. [Reflexión General de la Unidad 1 ](#2-reflexión-general-de-la-unidad1)
 3. [Rúbrica Plenaria](#3-plenary-mode3-direct-addressing)
 4. [Ejercicios de Clase Microproccessor](#4-ejercicios-realizados-en-clase)
 5. [Questions and Problems Chapter 2](#5-actividad)
