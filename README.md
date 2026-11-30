@@ -230,6 +230,7 @@ Aprendí que un portafolio de evidencias no consiste únicamente en reunir las a
 Uno de los aspectos que debo mejorar es profundizar en mis reflexiones, explicando con mayor claridad qué conocimientos adquirí y cómo puedo aplicarlos. También necesito identificar errores específicos en mis actividades y proponer soluciones concretas, en lugar de mencionar únicamente aspectos generales. 
 
 ---
+
 # 2. Reflexión General de la Unidad 1 
 
 Esta primera unidad de Arquitectura de Computadoras me permitió pasar de una visión más difícil de los conceptos a una comprensión más sólida y conectada de cómo realmente funcionan las computadoras por dentro, comencé con la prueba diagnóstica, que me ayudó a identificar lo que ya recordaba y, sobre todo, lo que aún no tenía claro (historia de los procesadores, transistores, Ley de Moore y registros). 
@@ -412,7 +413,7 @@ Identificar y conocer los diferentes componentes que conforman un equipo de cóm
 
 # Índice
 
-1. [Rúbrica del Portafolio de la Unidad 2](#1-rubrica-portafolio-de-evidencias-unidad2)
+1. [Rúbrica del Portafolio de la Unidad 2](#1-ReflexiónGeneraldelaUnidad1)
 2. [Reflexión General de la Unidad 2](#2-reflexión-general-de-la-unidad2)
 3. [Práctica de laboratorio 1](#3-Práctica-de-Laboratorio-1.-Documento-de-cotización-para-ensamble-de-equipos-de-cómputo.)
 4. [Elaboración de guía de mantenimiento](#4-Elaboración-de-guía-de-mantenimiento)
