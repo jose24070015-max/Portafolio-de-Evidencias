@@ -50,11 +50,13 @@ En esta actividad diagnostica, entendimos cuál fue el primer microprocesador qu
 ![Prueba diagnóstica](Diagnostica2.jpeg)
 
 ## ¿Qué aprendí?
+
 Recordé varios conceptos básicos, pero también me di cuenta de que necesitaba repasar más a fondo la historia de los procesadores y el impacto que tienen las leyes tecnológicas en su desarrollo.
 
 También me permitió tener una idea de los temas que se trabajarían posteriormente durante la unidad.
 
 ## Errores y aspectos por mejorar
+
 Al ser una diagnostica, me di cuenta sobre algunos conceptos en específico que yo desconocía, me di cuenta que aún no los tenía claros los que se relacionan con la arquitectura de computadores. 
 
 ---
@@ -420,9 +422,9 @@ Identificar y conocer los diferentes componentes que conforman un equipo de cóm
 3. [Práctica de laboratorio 1](#3-Práctica-de-Laboratorio-1.-Documento-de-cotización-para-ensamble-de-equipos-de-cómputo.)
 4. [Elaboración de guía de mantenimiento](#4-Elaboración-de-guía-de-mantenimiento)
 5. [Laboratorio Chipset](#5-Laboratorio-Chipset)
-6. [Práctica de laboratorio 2](#6-Práctica-de-laboratorio-2.-Mantenimiento-de-equipos-de-cómputo.)
-7. [Reflexión General de la Unidad 3](#7-reflexión-general-de-la-unidad3)
-8. [Conclusión](#8-conclusión) 
+6. [Práctica de laboratorio 2](#6-Práctica-de-laboratorio-2-Mantenimiento-de-equipos-de-cómputo.)
+7. [Reflexión General de la Unidad 3](#7-Reflexión-General-de-la-Unidad-3.)
+8. [Conclusión](#8-Conclusión) 
 
 ---
 
@@ -486,6 +488,7 @@ Indentificamos los componentes internos y externos de una laptop, diferenciando 
 Se pueden mejorar algunos detalles, especialmente en la ortografía, ya que existen palabras incompletas y errores en algunas instrucciones. Nos hizo falta desarrollar mejor el apartado de mantenimiento preventivo. Asimismo, sería conveniente incluir referencias bibliográficas, corregir algunos datos técnicos y ampliar las pruebas de funcionamiento.
 
 ---
+
 # 5. Laboratorio Chipset
 
 ## Descripción de la actividad
@@ -506,7 +509,8 @@ También comprendí las diferencias generales entre las arquitecturas de Intel y
 En el apartado de la arquitectura moderna de Intel se incluyó por error el esquema de la arquitectura tradicional de puente norte y puente sur, mientras que en la sección de AMD hizo falta agregar un diagrama de conexiones similar y actualizar la fotografía del procesador para que coincidiera con la plataforma AM5 mencionada en el texto. Finalmente, se puede mejorar la distribución visual evitando que algunos textos se encimen con las imágenes y cuidando la redacción de la conclusión para darle mayor claridad mediante el uso adecuado de signos de puntuación.
 
 ---
-# 6. Práctica  de laboratorio 2. Mantenimiento de equipos de cómputo
+
+# 6. Práctica de laboratorio 2 Mantenimiento de equipos de cómputo.
 
 ## Descripción de la actividad
 En esta práctica de laboratorio se realizó el mantenimiento preventivo físico de una laptop HP mediante su desarmado parcial y limpieza interna. Durante la actividad se aplicaron medidas de seguridad como el uso de pulsera antiestática y la desconexión previa de la batería para retirar componentes clave como el disco de estado sólido (SSD) y el sistema de enfriamiento, limpiando el polvo acumulado con brocha antes de reensamblar el equipo y verificar su correcto encendido.
@@ -523,17 +527,21 @@ Evidencias de la prática
 ![Imagen](Evifoto1.jpg)
 
 ## ¿Qué aprendí?
+
 Aprendí a realizar de forma segura y ordenada el mantenimiento preventivo interno de una computadora portátil, aplicando protocolos esenciales como el uso de pulsera antiestática y la desconexión de la batería antes de manipular cualquier pieza. Además, adquirí práctica en el desarmado, limpieza de polvo y reensamblaje de componentes internos delicados como la unidad de almacenamiento (SSD) y el sistema de ventilación, comprobando al final que el equipo encendiera y funcionara sin problemas.
 
 ## Errores y aspectos por mejorar
+
 Durante la práctica pudimos haber limpiado los contactos de los componentes con alcohol isopropílico para asegurar una mejor conexión, organizado los tornillos por tamaño durante el desarmado para agilizar el reensamblaje (aún que asi fue pero los tamaños de los tornillos revolvían) y realizado pruebas de temperatura o rendimiento antes y después del servicio para comprobar de forma medible la mejora del equipo.
 
 ---
-## Reflexión General de la Unidad 3 
+
+## Reflexión General de la Unidad 3.
 
 A lo largo de la Unidad 3 logré integrar la teoría con la práctica al comprender cómo funciona internamente la arquitectura de una computadora y cómo aplicar ese conocimiento en su cuidado físico. Por un lado, estudiar la evolución y el papel del chipset me permitió entender de qué manera se comunican el procesador, la memoria y los distintos periféricos para garantizar un rendimiento fluido. Por otro lado, la práctica de laboratorio reforzó este aprendizaje al llevarme a manipular directamente los componentes internos de un equipo portátil para realizar su mantenimiento preventivo bajo medidas de seguridad adecuadas.
 
 ---
-## Conclusión
+
+## Conclusión.
 
 Los conocimientos adquiridos en esta unidad son fundamentales para mi formación profesional, ya que permiten diagnosticar, mantener y optimizar equipos de cómputo con criterio técnico y seguridad. Comprender tanto la comunicación interna de los componentes como su correcto mantenimiento físico sienta bases sólidas para resolver fallas reales de hardware y prolongar la vida útil de cualquier sistema.
