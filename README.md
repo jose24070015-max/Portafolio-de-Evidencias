@@ -410,6 +410,7 @@ Como parte de la actividad portafolio de evidencias, nos introduciremos a una di
 ---
 # Objetivo del Portafolio 
 Identificar y conocer los diferentes componentes que conforman un equipo de cómputo, comprendiendo sus características, funciones y compatibilidad, para desarrollar los conocimientos necesarios que permitan seleccionar y ensamblar correctamente una computadora.
+
 ---
 
 # Índice
@@ -418,7 +419,7 @@ Identificar y conocer los diferentes componentes que conforman un equipo de cóm
 2. [Reflexión General de la Unidad 2](#2-Reflexión-general-de-la-Unidad-2)
 3. [Práctica de laboratorio 1](#3-Práctica-de-Laboratorio-1.-Documento-de-cotización-para-ensamble-de-equipos-de-cómputo.)
 4. [Elaboración de guía de mantenimiento](#4-Elaboración-de-guía-de-mantenimiento)
-5. [Laboratorio Chipset](#5-1.-Laboratorio-Chipset)
+5. [Laboratorio Chipset](#5-Laboratorio-Chipset)
 6. [Práctica de laboratorio 2](#6-Práctica-de-laboratorio-2.-Mantenimiento-de-equipos-de-cómputo.)
 7. [Reflexión General de la Unidad 3](#7-reflexión-general-de-la-unidad3)
 8. [Conclusión](#8-conclusión) 
@@ -485,7 +486,7 @@ Indentificamos los componentes internos y externos de una laptop, diferenciando 
 Se pueden mejorar algunos detalles, especialmente en la ortografía, ya que existen palabras incompletas y errores en algunas instrucciones. Nos hizo falta desarrollar mejor el apartado de mantenimiento preventivo. Asimismo, sería conveniente incluir referencias bibliográficas, corregir algunos datos técnicos y ampliar las pruebas de funcionamiento.
 
 ---
-# 5. 1. Laboratorio Chipset
+# 5. Laboratorio Chipset
 
 ## Descripción de la actividad
 En esta actividad se investigó qué es el chipset, cómo ha cambiado con el tiempo y cuál es su papel dentro de una computadora para comunicar al procesador con el resto de los componentes. Además, se compararon las propuestas actuales de Intel y AMD, explicando cómo este elemento ayuda a que el equipo funcione de manera rápida y estable al usar varios programas a la vez.
