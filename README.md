@@ -438,7 +438,7 @@ A través de este documento estructuré las evidencias seleccionadas e integré 
 ## Evidencia 
 Rúbrica de la Unidad 2 
 
-![Imagen](rubricaU2.jpg)
+![Imagen](rubricaportafolioU2.jpg)
 
 ## ¿Qué aprendí?
 
