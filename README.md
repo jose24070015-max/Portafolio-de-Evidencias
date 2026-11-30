@@ -414,11 +414,11 @@ Identificar y conocer los diferentes componentes que conforman un equipo de cóm
 
 # Índice
 
-1. [Rúbrica del Portafolio de la Unidad 2](#1-ReflexiónGeneraldelaUnidad1)
-2. [Reflexión General de la Unidad 2](#2-reflexión-general-de-la-unidad2)
+1. [Rúbrica del Portafolio de la Unidad 2](#1-Rúbrica-del-Portafolio-de-la-Unidad-2)
+2. [Reflexión General de la Unidad 2](#2-Reflexión-general-de-la-Unidad-2)
 3. [Práctica de laboratorio 1](#3-Práctica-de-Laboratorio-1.-Documento-de-cotización-para-ensamble-de-equipos-de-cómputo.)
 4. [Elaboración de guía de mantenimiento](#4-Elaboración-de-guía-de-mantenimiento)
-5. [Laboratorio Chipset](#5-1.Laboratorio-Chipset)
+5. [Laboratorio Chipset](#5-1.-Laboratorio-Chipset)
 6. [Práctica de laboratorio 2](#6-Práctica-de-laboratorio-2.-Mantenimiento-de-equipos-de-cómputo.)
 7. [Reflexión General de la Unidad 3](#7-reflexión-general-de-la-unidad3)
 8. [Conclusión](#8-conclusión) 
