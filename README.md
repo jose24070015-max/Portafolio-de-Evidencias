@@ -386,3 +386,151 @@ El desarrollo de este portafolio de evidencias de la Unidad 2 permitió evaluar 
 Como resultado de este proceso, no solo se fortaleció la capacidad técnica para analizar instrucciones y calcular direcciones de memoria, sino que también se puede reconocer las dificultades iniciales con el cálculo hexadecimal y la identificación de operandos inválidos permitió establecer estrategias de mejora. 
 
 ---
+
+# Portafolio de Evidencias - Unidad 3
+
+## Arquitectura de Computadoras
+**Alumno:** Jose Israel Canche Tamayo 
+
+**Semestre y grupo:** 5B  
+**Materia:** Arquitectura de Computadoras  
+**Docente:** Gabriel Ubaldo González Cauich  
+**Unidad:** 3  
+**Actividad:** Portafolio de Evidencias  
+**Período:** 2026-B  
+
+*Motul, Yucatán, México; 30 de Noviembre de 2026*
+
+---
+# Introducción
+Como parte de la actividad portafolio de evidencias, nos introduciremos a una distinta unidad la cual es la selección de componentes para ensamble de equipos de cómputo, con el propósito de conocer las características y funciones de cada componente, así como su importancia para elegir las piezas adecuadas y lograr el correcto funcionamiento de un equipo de cómputo.
+
+---
+# Objetivo del Portafolio 
+Identificar y conocer los diferentes componentes que conforman un equipo de cómputo, comprendiendo sus características, funciones y compatibilidad, para desarrollar los conocimientos necesarios que permitan seleccionar y ensamblar correctamente una computadora.
+---
+
+# Índice
+
+1. [Rúbrica del Portafolio de la Unidad 2](#1-rubrica-portafolio-de-evidencias-unidad2)
+2. [Reflexión General de la Unidad 2](#2-reflexión-general-de-la-unidad2)
+3. [Práctica de laboratorio 1](#3-Práctica-de-Laboratorio-1.-Documento-de-cotización-para-ensamble-de-equipos-de-cómputo.)
+4. [Elaboración de guía de mantenimiento](#4-Elaboración-de-guía-de-mantenimiento)
+5. [Laboratorio Chipset](#5-1.Laboratorio-Chipset)
+6. [Práctica de laboratorio 2](#6-Práctica-de-laboratorio-2.-Mantenimiento-de-equipos-de-cómputo.)
+7. [Reflexión General de la Unidad 3](#7-reflexión-general-de-la-unidad3)
+8. [Conclusión](#8-conclusión) 
+
+---
+
+# 1. Rúbrica del Portafolio de la Unidad 2
+
+## Descripción de la actividad
+
+## Evidencia 
+
+## ¿Qué aprendí?
+
+## Errores y aspectos por mejorar
+
+---
+# 2. Reflexión General de la Unidad 2
+
+
+---
+# 3. Práctica de Laboratorio 1. Documento de cotización para ensamble de equipos de cómputo.
+
+## Descripción de la actividad
+En esta actividad se realizaron dos cotizaciones para el ensamble de equipos de cómputo, una de gama baja o media y otra de altas prestaciones. Se investigaron las características, funciones, precios y compatibilidad de los componentes, considerando las necesidades de cada tipo de usuario y el presupuesto disponible.
+
+## Evidencia 
+Documento de cotización para el ensamble de una pc para los siguientes casos de estudio por equipos
+![Imagen](PrácticadeLaboratorio1_Cotización-para-ensamble-de-equipos-de-cómputo_CruzAyari,CancheIsrael,TamayoMia_5°B.pdf)
+Evidencias del documento sellado en clase por el docente. 
+![Imagen](cotizacionsello.jpg)
+![Imagen](cotizacionsello2.jpg)
+Evidencias de nuestra rúbrica co-evaluada
+![Imagen](rubricaeva.jpg)
+Evidencias de la rúbrica que co-evaluamos
+![Imagen](rubricaevar.jpg)
+
+## ¿Qué aprendí?
+Aprendería a identificar los componentes de una computadora, conocer sus funciones y características, verificar su compatibilidad y comparar precios para seleccionar el hardware adecuado según las necesidades del usuario y su presupuesto.
+
+## Errores y aspectos por mejorar
+El documento presenta una investigación bastante completa sobre la selección de componentes para el ensamble de equipos de cómputo. Sin embargo, consideramos que hay algunos aspectos que se pueden mejorar, principalmente en la verificación de los precios, ya que algunas cantidades parecen elevadas y podrían contener errores. 
+
+También hace falta completar las imágenes de algunos componentes y agregar las referencias bibliográficas o enlaces de las páginas consultadas. Asimismo, sería conveniente mejorar algunos detalles de presentación, revisar la redacción y especificar con mayor precisión las características de ciertos componentes. 
+
+En general, el trabajo cumple con su propósito, pero estos cambios ayudarían a que la información sea más clara, confiable y tenga una mejor presentación.
+
+---
+# 4. Elaboración de guía de mantenimiento
+
+## Descripción de la actividad
+En esta actividad se elaboró una guía de mantenimiento para una laptop HP, en la que se identificaron sus componentes internos y externos, las herramientas necesarias y los procedimientos de mantenimiento preventivo y correctivo. También se describieron las medidas de seguridad y las pruebas de funcionamiento para conservar el equipo en buenas condiciones.
+
+## Evidencia 
+Documento de la guía de mantenimiento
+![Imagen](GUÍA-DE-MANTENIMIENTO.pdf)
+Sello del documento de la guía.
+![Imagen](selloguia.jpg)
+
+## ¿Qué aprendí?
+Indentificamos los componentes internos y externos de una laptop, diferenciando el mantenimiento preventivo del correctivo y siguiendo las medidas de seguridad adecuadas para evitar daños en el equipo.
+
+## Errores y aspectos por mejorar
+Se pueden mejorar algunos detalles, especialmente en la ortografía, ya que existen palabras incompletas y errores en algunas instrucciones. Nos hizo falta desarrollar mejor el apartado de mantenimiento preventivo. Asimismo, sería conveniente incluir referencias bibliográficas, corregir algunos datos técnicos y ampliar las pruebas de funcionamiento.
+
+---
+# 5. 1. Laboratorio Chipset
+
+## Descripción de la actividad
+En esta actividad se investigó qué es el chipset, cómo ha cambiado con el tiempo y cuál es su papel dentro de una computadora para comunicar al procesador con el resto de los componentes. Además, se compararon las propuestas actuales de Intel y AMD, explicando cómo este elemento ayuda a que el equipo funcione de manera rápida y estable al usar varios programas a la vez.
+
+## Evidencia 
+Presentación de los casos de estudio 
+->Intel Block Diagram (PCH Architecture)
+->AMD Chipset Diagrams
+![Imagen](Laboratorio-Chipset.pdf)
+
+## ¿Qué aprendí?
+Aprendí a identificar la función principal del chipset como el encargado de coordinar la comunicación entre el procesador y los demás componentes de la computadora, así como la evolución que ha tenido para hacer que los equipos actuales sean más rápidos al conectar piezas clave como la memoria y los gráficos directamente al procesador. 
+
+También comprendí las diferencias generales entre las arquitecturas de Intel y AMD, y cómo la calidad de este componente influye directamente en la estabilidad y fluidez del sistema al realizar varias tareas al mismo tiempo.
+
+## Errores y aspectos por mejorar
+En el apartado de la arquitectura moderna de Intel se incluyó por error el esquema de la arquitectura tradicional de puente norte y puente sur, mientras que en la sección de AMD hizo falta agregar un diagrama de conexiones similar y actualizar la fotografía del procesador para que coincidiera con la plataforma AM5 mencionada en el texto. Finalmente, se puede mejorar la distribución visual evitando que algunos textos se encimen con las imágenes y cuidando la redacción de la conclusión para darle mayor claridad mediante el uso adecuado de signos de puntuación.
+
+---
+# 6. Práctica  de laboratorio 2. Mantenimiento de equipos de cómputo
+
+## Descripción de la actividad
+En esta práctica de laboratorio se realizó el mantenimiento preventivo físico de una laptop HP mediante su desarmado parcial y limpieza interna. Durante la actividad se aplicaron medidas de seguridad como el uso de pulsera antiestática y la desconexión previa de la batería para retirar componentes clave como el disco de estado sólido (SSD) y el sistema de enfriamiento, limpiando el polvo acumulado con brocha antes de reensamblar el equipo y verificar su correcto encendido.
+
+## Evidencia 
+Rúbrica
+![Imagen](RubricaM.jpg)
+![Imagen](RubricaM2.jpg)
+Evidencias Bitácora
+![Imagen](Bitacora2.jpg)
+![Imagen](Bitacora.jpg)
+Evidencias de la prática
+![Imagen](Evifoto.jpg)
+![Imagen](Evifoto1.jpg)
+
+## ¿Qué aprendí?
+Aprendí a realizar de forma segura y ordenada el mantenimiento preventivo interno de una computadora portátil, aplicando protocolos esenciales como el uso de pulsera antiestática y la desconexión de la batería antes de manipular cualquier pieza. Además, adquirí práctica en el desarmado, limpieza de polvo y reensamblaje de componentes internos delicados como la unidad de almacenamiento (SSD) y el sistema de ventilación, comprobando al final que el equipo encendiera y funcionara sin problemas.
+
+## Errores y aspectos por mejorar
+Durante la práctica pudimos haber limpiado los contactos de los componentes con alcohol isopropílico para asegurar una mejor conexión, organizado los tornillos por tamaño durante el desarmado para agilizar el reensamblaje (aún que asi fue pero los tamaños de los tornillos revolvían) y realizado pruebas de temperatura o rendimiento antes y después del servicio para comprobar de forma medible la mejora del equipo.
+
+---
+## Reflexión General de la Unidad 3 
+
+A lo largo de la Unidad 3 logré integrar la teoría con la práctica al comprender cómo funciona internamente la arquitectura de una computadora y cómo aplicar ese conocimiento en su cuidado físico. Por un lado, estudiar la evolución y el papel del chipset me permitió entender de qué manera se comunican el procesador, la memoria y los distintos periféricos para garantizar un rendimiento fluido. Por otro lado, la práctica de laboratorio reforzó este aprendizaje al llevarme a manipular directamente los componentes internos de un equipo portátil para realizar su mantenimiento preventivo bajo medidas de seguridad adecuadas.
+
+---
+## Conclusión
+
+Los conocimientos adquiridos en esta unidad son fundamentales para mi formación profesional, ya que permiten diagnosticar, mantener y optimizar equipos de cómputo con criterio técnico y seguridad. Comprender tanto la comunicación interna de los componentes como su correcto mantenimiento físico sienta bases sólidas para resolver fallas reales de hardware y prolongar la vida útil de cualquier sistema.
