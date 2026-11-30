@@ -11,7 +11,6 @@
 **Período:** 2026-B  
 
 *Motul, Yucatán, México; 23 de septiembre de 2026*
-
 ---
 
 # Introducción
