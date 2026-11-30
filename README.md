@@ -622,7 +622,7 @@ El objetivo de este portafolio de evidencias es recopilar, organizar y analizar 
 
 ## Evidencia 
 Rúbrica 
-![Documento](laboratoriochipset.pdf)
+![Image](rubri.pdf)
 
 ## ¿Qué aprendí?
 
