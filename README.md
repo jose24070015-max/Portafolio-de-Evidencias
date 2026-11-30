@@ -422,8 +422,8 @@ Identificar y conocer los diferentes componentes que conforman un equipo de cóm
 3. [Práctica de laboratorio 1](#3-Práctica-de-Laboratorio-1.-Documento-de-cotización-para-ensamble-de-equipos-de-cómputo.)
 4. [Elaboración de guía de mantenimiento](#4-Elaboración-de-guía-de-mantenimiento)
 5. [Laboratorio Chipset](#5-Laboratorio-Chipset)
-6. [Práctica de laboratorio 2](#6-Práctica-de-laboratorio-2-Mantenimiento-de-equipos-de-cómputo.)
-7. [Reflexión General de la Unidad 3](#7-Reflexión-General-de-la-Unidad-3.)
+6. [Práctica de laboratorio 2](#6-Práctica-de-laboratorio-2-Mantenimiento-de-equipos-de-cómputo)
+7. [Reflexión General de la Unidad 3](#7-Reflexión-General-de-la-Unidad-3)
 8. [Conclusión](#8-Conclusión) 
 
 ---
@@ -510,7 +510,7 @@ En el apartado de la arquitectura moderna de Intel se incluyó por error el esqu
 
 ---
 
-# 6. Práctica de laboratorio 2 Mantenimiento de equipos de cómputo.
+# 6. Práctica de laboratorio 2 Mantenimiento de equipos de cómputo
 
 ## Descripción de la actividad
 En esta práctica de laboratorio se realizó el mantenimiento preventivo físico de una laptop HP mediante su desarmado parcial y limpieza interna. Durante la actividad se aplicaron medidas de seguridad como el uso de pulsera antiestática y la desconexión previa de la batería para retirar componentes clave como el disco de estado sólido (SSD) y el sistema de enfriamiento, limpiando el polvo acumulado con brocha antes de reensamblar el equipo y verificar su correcto encendido.
@@ -536,12 +536,12 @@ Durante la práctica pudimos haber limpiado los contactos de los componentes con
 
 ---
 
-## Reflexión General de la Unidad 3.
+## Reflexión General de la Unidad 3
 
 A lo largo de la Unidad 3 logré integrar la teoría con la práctica al comprender cómo funciona internamente la arquitectura de una computadora y cómo aplicar ese conocimiento en su cuidado físico. Por un lado, estudiar la evolución y el papel del chipset me permitió entender de qué manera se comunican el procesador, la memoria y los distintos periféricos para garantizar un rendimiento fluido. Por otro lado, la práctica de laboratorio reforzó este aprendizaje al llevarme a manipular directamente los componentes internos de un equipo portátil para realizar su mantenimiento preventivo bajo medidas de seguridad adecuadas.
 
 ---
 
-## Conclusión.
+## Conclusión
 
 Los conocimientos adquiridos en esta unidad son fundamentales para mi formación profesional, ya que permiten diagnosticar, mantener y optimizar equipos de cómputo con criterio técnico y seguridad. Comprender tanto la comunicación interna de los componentes como su correcto mantenimiento físico sienta bases sólidas para resolver fallas reales de hardware y prolongar la vida útil de cualquier sistema.
