@@ -132,7 +132,6 @@ Montamos un circuito físico en protoboard utilizando un chip de memoria RAM est
 Utilizamos componentes como la memoria 6116, protoboard, microswitches, botones, un display de 7 segmentos, resistencias, LEDs, integrados auxiliares y bastante cable de conexión.
 
 ## Evidencia
-![Practica](RAM.jpg)
 ![Practica](RAM1.jpg)
 ![Practica](RAM2.jpg)
 ![Practica](RAM3.jpg)
