@@ -522,7 +522,8 @@ Presentación de los casos de estudio
 ->Intel Block Diagram (PCH Architecture)
 ->AMD Chipset Diagrams
 
-![Documento](laboratoriochipset.pdf)
+![laboratoriochipset](laboratoriochipset.pdf)
+
 
 ## ¿Qué aprendí?
 Aprendí a identificar la función principal del chipset como el encargado de coordinar la comunicación entre el procesador y los demás componentes de la computadora, así como la evolución que ha tenido para hacer que los equipos actuales sean más rápidos al conectar piezas clave como la memoria y los gráficos directamente al procesador. 
