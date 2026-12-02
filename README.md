@@ -464,7 +464,22 @@ En esta actividad se realizaron dos cotizaciones para el ensamble de equipos de 
 ## Evidencia 
 Documento de cotización para el ensamble de una pc para los siguientes casos de estudio por equipos
 
-![Documento de la Práctica 1](prácticadelaboratorio1cotización.pdf)
+![Imagen](cot1.png)
+![Imagen](cot2.png)
+![Imagen](cot3.png)
+![Imagen](cot4.png)
+![Imagen](cot5.png)
+![Imagen](cot6.png)
+![Imagen](cot7.png)
+![Imagen](cot8.png)
+![Imagen](cot9.png)
+![Imagen](cot10.png)
+![Imagen](cot11.png)
+![Imagen](cot12.png)
+![Imagen](cot13.png)
+![Imagen](cot14.png)
+![Imagen](cot15.png)
+![Imagen](cot16.png)
 
 Evidencias del documento sellado en clase por el docente. 
 
@@ -498,7 +513,17 @@ En esta actividad se elaboró una guía de mantenimiento para una laptop HP, en 
 ## Evidencia 
 Documento de la guía de mantenimiento
 
-![Guía de Mantenimiento](guíademantenimiento.pdf)
+![Image](g1.png)
+![Image](g2.png)
+![Image](g3.png)
+![Image](g4.png)
+![Image](g5.png)
+![Image](g6.png)
+![Image](g7.png)
+![Image](g8.png)
+![Image](g9.png)
+![Image](g10.png)
+![Image](g11.png)
 
 Sello del documento de la guía.
 
@@ -522,8 +547,18 @@ Presentación de los casos de estudio
 ->Intel Block Diagram (PCH Architecture)
 ->AMD Chipset Diagrams
 
-![laboratoriochipset](laboratoriochipset.pdf)
-
+![Image](pres1.png)
+![Image](pres2.png)
+![Image](pres3.png)}
+![Image](pres4.png)
+![Image](pres5.png)
+![Image](pres6.png)
+![Image](pres7.png)
+![Image](pres8.png)
+![Image](pres9.png)
+![Image](pres10.png)
+![Image](pres11.png)
+![Image](pres12.png)
 
 ## ¿Qué aprendí?
 Aprendí a identificar la función principal del chipset como el encargado de coordinar la comunicación entre el procesador y los demás componentes de la computadora, así como la evolución que ha tenido para hacer que los equipos actuales sean más rápidos al conectar piezas clave como la memoria y los gráficos directamente al procesador. 
